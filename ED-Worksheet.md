@@ -14,7 +14,7 @@
 9 | What you want machine to do? | generate pleasant music using glass |   | Yes |  
 10 | Do you need any extra features | It should play the music based on user requirement. | Yes |   |  
 11 | Should the bot show start and stop notification? | Yes. If possible. |   | Yes |  
-12 | Should the machine be user friendly? | Yes even person with no knowledge about device can use it easily. |   |   |  
+12 | Should the machine be user friendly? | Yes even person with no knowledge about device can use it easily. | Yes   |   |  
 13 | What should be the duration of to have machine ready for use? | 3 months |   |   |  Yes
 
 <!--EndFragment-->
