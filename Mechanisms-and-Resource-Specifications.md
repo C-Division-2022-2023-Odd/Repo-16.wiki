@@ -1,4 +1,4 @@
-## MOTOR SIZING
+## Motor Sizing
 1.Driver pin:   Nylon
 
 Diameter=8mm
